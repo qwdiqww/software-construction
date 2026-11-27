@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Lexer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Greibach.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Greibach.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:LT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Lexer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:In.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:In.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IDD-2026.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:IDD-2026.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Semantic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Error.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:IT.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:IT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Semantic.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:MFST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:MFST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:LT.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:GRB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:GRB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Log.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Parm.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Out.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Parm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Out.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:Log.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:FST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{576D4C28-E29F-4B1D-8F93-9920B068B3ED}|IDD-2026.vcxproj|solutionrelative:FST.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Semantic.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.cpp",
+              "RelativeDocumentMoniker": "Semantic.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.cpp",
+              "RelativeToolTip": "Semantic.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAKMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-18T15:34:35.645Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Semantic.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.h",
+              "RelativeDocumentMoniker": "Semantic.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Semantic.h",
+              "RelativeToolTip": "Semantic.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-18T15:34:20.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LT.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.cpp",
+              "RelativeDocumentMoniker": "LT.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.cpp",
+              "RelativeToolTip": "LT.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-04T21:17:38.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.cpp",
+              "RelativeDocumentMoniker": "Error.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.cpp",
+              "RelativeToolTip": "Error.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:12:03.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDD-2026.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IDD-2026.cpp",
+              "RelativeDocumentMoniker": "IDD-2026.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IDD-2026.cpp",
+              "RelativeToolTip": "IDD-2026.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:20:05.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Greibach.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Greibach.cpp",
+              "RelativeDocumentMoniker": "Greibach.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Greibach.cpp",
+              "RelativeToolTip": "Greibach.cpp",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAACgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:15:14.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MFST.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.cpp",
+              "RelativeDocumentMoniker": "MFST.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.cpp",
+              "RelativeToolTip": "MFST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:14:53.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IT.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.cpp",
+              "RelativeDocumentMoniker": "IT.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.cpp",
+              "RelativeToolTip": "IT.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:14:17.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Log.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.cpp",
+              "RelativeDocumentMoniker": "Log.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.cpp",
+              "RelativeToolTip": "Log.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:14:02.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GRB.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.cpp",
+              "RelativeDocumentMoniker": "GRB.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.cpp",
+              "RelativeToolTip": "GRB.cpp",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:13:48.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FST.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.cpp",
+              "RelativeDocumentMoniker": "FST.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.cpp",
+              "RelativeToolTip": "FST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:13:25.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lexer.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.cpp",
+              "RelativeDocumentMoniker": "Lexer.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.cpp",
+              "RelativeToolTip": "Lexer.cpp",
+              "ViewState": "AgIAAD8CAAAAAAAAAAAswD8BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:13:04.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Out.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.cpp",
+              "RelativeDocumentMoniker": "Out.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.cpp",
+              "RelativeToolTip": "Out.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:12:40.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "In.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.cpp",
+              "RelativeDocumentMoniker": "In.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.cpp",
+              "RelativeToolTip": "In.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAIIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:12:27.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Parm.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.cpp",
+              "RelativeDocumentMoniker": "Parm.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.cpp",
+              "RelativeToolTip": "Parm.cpp",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-01T15:12:14.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FST.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.h",
+              "RelativeDocumentMoniker": "FST.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\FST.h",
+              "RelativeToolTip": "FST.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:06:18.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MFST.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.h",
+              "RelativeDocumentMoniker": "MFST.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\MFST.h",
+              "RelativeToolTip": "MFST.h",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:05:55.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GRB.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.h",
+              "RelativeDocumentMoniker": "GRB.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\GRB.h",
+              "RelativeToolTip": "GRB.h",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwCYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:05:39.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lexer.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.h",
+              "RelativeDocumentMoniker": "Lexer.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Lexer.h",
+              "RelativeToolTip": "Lexer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:04:57.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IT.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.h",
+              "RelativeDocumentMoniker": "IT.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\IT.h",
+              "RelativeToolTip": "IT.h",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:04:44.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LT.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.h",
+              "RelativeDocumentMoniker": "LT.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\LT.h",
+              "RelativeToolTip": "LT.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:04:33.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Log.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.h",
+              "RelativeDocumentMoniker": "Log.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Log.h",
+              "RelativeToolTip": "Log.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:04:14.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Parm.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.h",
+              "RelativeDocumentMoniker": "Parm.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Parm.h",
+              "RelativeToolTip": "Parm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:03:12.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Out.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.h",
+              "RelativeDocumentMoniker": "Out.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Out.h",
+              "RelativeToolTip": "Out.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:02:59.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "In.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.h",
+              "RelativeDocumentMoniker": "In.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\In.h",
+              "RelativeToolTip": "In.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:02:45.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Error.h",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.h",
+              "RelativeDocumentMoniker": "Error.h",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\IDD-2026\\Error.h",
+              "RelativeToolTip": "Error.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-01T15:02:27.665Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
