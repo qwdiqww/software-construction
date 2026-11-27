@@ -1,0 +1,273 @@
+﻿Сборка начата 03.11.2026 12:22:04.
+Уровень детализации журнала: Normal.     1>Проект "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" в узле 2 (целевые объекты Rebuild).
+     1>_PrepareForClean:
+         Файл "IDD-2026\x64\Debug\IDD-2026.tlog\IDD-2026.lastbuildstate" удаляется.
+       PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Обращение к "IDD-2026\x64\Debug\IDD-2026.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"IDD-2026\x64\Debug\\" /Fd"IDD-2026\x64\Debug\vc143.pdb" /external:W3 /Gd /TP /FC /errorReport:prompt Error.cpp FST.cpp GRB.cpp Greibach.cpp "IDD-2026.cpp" In.cpp IT.cpp Lexer.cpp Log.cpp LT.cpp MFST.cpp Out.cpp Parm.cpp
+         Error.cpp
+         FST.cpp
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\FST.cpp(51,17): warning C4267: инициализация: преобразование из "size_t" в "short"; возможна потеря данных
+         GRB.cpp
+         Greibach.cpp
+         IDD-2026.cpp
+         In.cpp
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(25,36): error C2059: синтаксическая ошибка: :
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(25,36): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,16): error C2065: in: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,25): error C2065: initCode: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,42): error C2065: in: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "size"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lines"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ignor"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenCount"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "text"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,44): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,44): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lineSize"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,36): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,36): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C2086: int In::in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9):
+              см. объявление "In::in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenLine"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,37): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,37): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(35,27): error C2065: infile: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(36,9): error C2059: синтаксическая ошибка: if
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(43,9): error C2059: синтаксическая ошибка: while
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(44,9): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(44,9): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(112,9): error C2059: синтаксическая ошибка: if
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(114,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(114,9): error C2365: In::addToken: переопределение; предыдущим определением было "функция"
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(9,10):
+              см. объявление "In::addToken"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(115,9): error C2059: синтаксическая ошибка: if
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(117,9): error C2059: синтаксическая ошибка: return
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,10): error C2182: "freein": недопустимое использование "void"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,17): error C2065: IN: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,21): error C2065: in: необъявленный идентификатор
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(121,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(122,9): error C2059: синтаксическая ошибка: if
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(123,9): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(123,9): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(128,9): error C2059: синтаксическая ошибка: delete
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(129,9): error C2059: синтаксическая ошибка: delete
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "text"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C2086: int in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9):
+              см. объявление "in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lineSize"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C2086: int in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9):
+              см. объявление "in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenLine"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C2086: int in: переопределение
+             D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9):
+              см. объявление "in"
+         
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenCount"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(134,5): error C2059: синтаксическая ошибка: }
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(134,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(135,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(135,1): error C2059: синтаксическая ошибка: }
+         IT.cpp
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\IT.cpp(18,38): error C2065: INT: необъявленный идентификатор
+         Lexer.cpp
+         Log.cpp
+         LT.cpp
+         MFST.cpp
+     1>D:\unik\3sem\courseworkKPO\IDD-2026\MFST.cpp(187,66): warning C4267: =: преобразование из "size_t" в "short"; возможна потеря данных
+         Out.cpp
+         Parm.cpp
+         Создание кода...
+     1>Сборка проекта "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" завершена (целевые объекты Rebuild) с ошибкой.
+
+Ошибка сборки.
+
+       "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" (целевой объект Rebuild ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\unik\3sem\courseworkKPO\IDD-2026\FST.cpp(51,17): warning C4267: инициализация: преобразование из "size_t" в "short"; возможна потеря данных
+         D:\unik\3sem\courseworkKPO\IDD-2026\MFST.cpp(187,66): warning C4267: =: преобразование из "size_t" в "short"; возможна потеря данных
+
+
+       "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" (целевой объект Rebuild ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(25,36): error C2059: синтаксическая ошибка: :
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(25,36): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,16): error C2065: in: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,25): error C2065: initCode: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(26,42): error C2065: in: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(27,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "size"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(28,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lines"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(29,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ignor"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(30,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenCount"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "text"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,44): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(32,44): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lineSize"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,36): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(33,36): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,9): error C2086: int In::in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenLine"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,37): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(34,37): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(35,27): error C2065: infile: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(36,9): error C2059: синтаксическая ошибка: if
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(43,9): error C2059: синтаксическая ошибка: while
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(44,9): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(44,9): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(112,9): error C2059: синтаксическая ошибка: if
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(114,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(114,9): error C2365: In::addToken: переопределение; предыдущим определением было "функция"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(115,9): error C2059: синтаксическая ошибка: if
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(117,9): error C2059: синтаксическая ошибка: return
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,10): error C2182: "freein": недопустимое использование "void"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,17): error C2065: IN: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(120,21): error C2065: in: необъявленный идентификатор
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(121,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(122,9): error C2059: синтаксическая ошибка: if
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(123,9): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(123,9): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(128,9): error C2059: синтаксическая ошибка: delete
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(129,9): error C2059: синтаксическая ошибка: delete
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(130,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "text"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,9): error C2086: int in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(131,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "lineSize"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,9): error C2086: int in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(132,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenLine"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C3927: "->": конечный тип возвращаемого значения недопустим после оператора объявления, не относящегося к функции.
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,11): error C3484: синтаксическая ошибка: требуется "->" перед возвращающим типом
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,12): error C3613: отсутствует тип возвращаемого значения после "->" (предполагается int)
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,9): error C2086: int in: переопределение
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(133,12): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "tokenCount"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(134,5): error C2059: синтаксическая ошибка: }
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(134,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(135,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+         D:\unik\3sem\courseworkKPO\IDD-2026\In.cpp(135,1): error C2059: синтаксическая ошибка: }
+         D:\unik\3sem\courseworkKPO\IDD-2026\IT.cpp(18,38): error C2065: INT: необъявленный идентификатор
+
+    Предупреждений: 2
+    Ошибок: 100
+
+Прошло времени 00:00:03.52

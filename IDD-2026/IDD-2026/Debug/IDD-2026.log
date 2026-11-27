@@ -1,0 +1,36 @@
+﻿Сборка начата 27.11.2026 14:05:29.
+Уровень детализации журнала: Normal.     1>Проект "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "IDD-2026\Debug\IDD-2026.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "IDD-2026\Debug\IDD-2026.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W3 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Fo"IDD-2026\Debug\\" /Fd"IDD-2026\Debug\vc143.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt Lexer.cpp
+         Lexer.cpp
+       Link:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\unik\3sem\courseworkKPO\IDD-2026\Debug\IDD-2026.exe" /INCREMENTAL /ILK:"IDD-2026\Debug\IDD-2026.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\unik\3sem\courseworkKPO\IDD-2026\Debug\IDD-2026.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\unik\3sem\courseworkKPO\IDD-2026\Debug\IDD-2026.lib" /MACHINE:X86 "IDD-2026\Debug\Error.obj"
+         "IDD-2026\Debug\FST.obj"
+         "IDD-2026\Debug\GRB.obj"
+         "IDD-2026\Debug\Greibach.obj"
+         "IDD-2026\Debug\IDD-2026.obj"
+         "IDD-2026\Debug\In.obj"
+         "IDD-2026\Debug\IT.obj"
+         "IDD-2026\Debug\Lexer.obj"
+         "IDD-2026\Debug\Log.obj"
+         "IDD-2026\Debug\LT.obj"
+         "IDD-2026\Debug\MFST.obj"
+         "IDD-2026\Debug\Out.obj"
+         "IDD-2026\Debug\Parm.obj"
+         "IDD-2026\Debug\Semantic.obj"
+         IDD-2026.vcxproj -> D:\unik\3sem\courseworkKPO\IDD-2026\Debug\IDD-2026.exe
+       FinalizeBuildStatus:
+         Файл "IDD-2026\Debug\IDD-2026.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "IDD-2026\Debug\IDD-2026.tlog\IDD-2026.lastbuildstate".
+     1>Сборка проекта "D:\unik\3sem\courseworkKPO\IDD-2026\IDD-2026.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.85
