@@ -1,2 +1,1 @@
-IDD-2026/IDD-2026/*
-IDD-2026/x64/*
+-e ".vs/\nDebug/\nRelease/\nx64/\nx86/\n*.obj\n*.exe\n*.pdb\n*.ipch\n*.pch"  
