@@ -21,7 +21,10 @@
 #define LEX_OSMOTRET 'o'
 #define LEX_LITERAL 'l'
 #define LEX_MIR 'm'
-#define LEX_BINARY_LITERAL 'b'
+#define LEX_PLUS 'v'
+#define LEX_MINUS 'v'
+#define LEX_MULATION 'v'
+#define LEX_DIVISION 'v'
 
 namespace LT {
 	struct Entry {
@@ -29,6 +32,7 @@ namespace LT {
 		int sn;
 		int idxTI;
 		char op = 0;
+		int paramsCount = 0;
 	};
 
 	struct LexTable {

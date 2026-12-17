@@ -20,6 +20,14 @@ namespace Parm {
 				wcscpy_s(parm.log, argv[i] + wcslen(PARM_LOG));
 				log = true;
 			}
+			if (wcscmp(argv[i], L"-trace:con") == 0)
+				parm.traceToConsole = true;
+			else if (wcscmp(argv[i], L"-trace:log") == 0)
+				parm.traceToConsole = false;
+			if (wcscmp(argv[i], L"-poliz:con") == 0)
+				parm.polizToConsole = true;
+			else if (wcscmp(argv[i], L"-poliz:log") == 0)
+				parm.polizToConsole = false;
 		}
 		if (!in)
 			throw ERROR_THROW(100);

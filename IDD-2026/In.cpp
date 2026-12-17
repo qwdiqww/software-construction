@@ -46,7 +46,7 @@ namespace In
             in.size++;
             if (c == '\n')
             {
-                if (inString)
+                if (inString || inAngleString)
                     throw ERROR_THROW_IN(203, line, wordLen);
                 addToken(in, word, wordLen, line);
                 wordLen = 0;
@@ -58,9 +58,7 @@ namespace In
             {
                 if (wordLen >= 255)
                     throw ERROR_THROW(204);
-
                 word[wordLen++] = c;
-
                 if (c == '>')
                 {
                     addToken(in, word, wordLen, line);
@@ -73,7 +71,6 @@ namespace In
             {
                 addToken(in, word, wordLen, line);
                 wordLen = 0;
-
                 word[wordLen++] = c;
                 inAngleString = true;
                 continue;
@@ -106,7 +103,6 @@ namespace In
                 word[wordLen++] = c;
                 continue;
             }
-
             unsigned char uc = (unsigned char)c;
             if (isspace(uc))
             {

@@ -178,7 +178,7 @@ namespace Lexer
 
     FST::FST typeStringLiteral("", 3,
         FST::NODE(1, FST::RELATION('<', 1)),
-        FST::NODE(86,
+        FST::NODE(89,
             FST::RELATION('À', 1), FST::RELATION('Á', 1), FST::RELATION('Â', 1),
             FST::RELATION('Ã', 1), FST::RELATION('Ä', 1), FST::RELATION('Å', 1),
             FST::RELATION('¨', 1), FST::RELATION('Æ', 1), FST::RELATION('Ç', 1),
@@ -206,8 +206,10 @@ namespace Lexer
             FST::RELATION('8', 1), FST::RELATION('9', 1), FST::RELATION('.', 1),
             FST::RELATION(',', 1), FST::RELATION('!', 1), FST::RELATION('?', 1),
             FST::RELATION(':', 1), FST::RELATION(';', 1), FST::RELATION('-', 1),
-            FST::RELATION('+', 1), FST::RELATION('È', 1), FST::RELATION('(', 1),
-            FST::RELATION(')', 1), FST::RELATION('>', 2)),
+            FST::RELATION('+', 1), FST::RELATION('(', 1), FST::RELATION(')', 1),
+            FST::RELATION('=', 1), FST::RELATION('/', 1), FST::RELATION('*', 1),
+            FST::RELATION('>', 2)
+        ),
         FST::NODE()
     );
     FST::FST typeCharLiteral("", 4,
@@ -243,7 +245,6 @@ namespace Lexer
         FST::NODE(1,
             FST::RELATION('\'', 3)
         ),
-
         FST::NODE()
     );
 
@@ -308,21 +309,21 @@ namespace Lexer
             FST::RELATION('8', 1), FST::RELATION('9', 1)
         )
     );
-    FST::FST typeBinaryLiteral("", 10,
-        FST::NODE(2, FST::RELATION('0', 1), FST::RELATION('1', 1)),
-        FST::NODE(2, FST::RELATION('0', 2), FST::RELATION('1', 2)),
-        FST::NODE(2, FST::RELATION('0', 3), FST::RELATION('1', 3)),
-        FST::NODE(2, FST::RELATION('0', 4), FST::RELATION('1', 4)),
-        FST::NODE(2, FST::RELATION('0', 5), FST::RELATION('1', 5)),
-        FST::NODE(2, FST::RELATION('0', 6), FST::RELATION('1', 6)),
-        FST::NODE(2, FST::RELATION('0', 7), FST::RELATION('1', 7)),
-        FST::NODE(2, FST::RELATION('0', 8), FST::RELATION('1', 8)),
-        FST::NODE(1, FST::RELATION('ä', 9)),
-        FST::NODE()
-    );
+    FST::FST typePlus("", 2,
+        FST::NODE(1, FST::RELATION('+', 1)),
+        FST::NODE());
+    FST::FST typeMinus("", 2,
+        FST::NODE(1, FST::RELATION('-', 1)),
+        FST::NODE());
+    FST::FST typeMulation("", 2,
+        FST::NODE(1, FST::RELATION('*', 1)),
+        FST::NODE());
+    FST::FST typeDivision("", 2,
+        FST::NODE(1, FST::RELATION('/', 1)),
+        FST::NODE());
 
-    FST::FST* automats[] = { &typeKubit, &typePero, &typeCraft, &typeInput, &typeIzlozhit, &typeExit, &typeChest, &typeCell, &typeStop, &typeEnchant, &typeDisenchant, &typeInvert, &typeSignal, &typeFetch, &typeOsmotret, &typeMir };
-    char lexemes[] = { LEX_KUBIT, LEX_PERO, LEX_CRAFT, LEX_INPUT, LEX_IZLOZHIT, LEX_EXIT, LEX_CHEST, LEX_CELL, LEX_STOP, LEX_ENCHANT, LEX_DISENCHANT, LEX_INVERT, LEX_SIGNAL, LEX_FETCH, LEX_OSMOTRET, LEX_MIR };
+    FST::FST* automats[] = { &typeKubit, &typePero, &typeCraft, &typeInput, &typeIzlozhit, &typeExit, &typeChest, &typeCell, &typeStop, &typeEnchant, &typeDisenchant, &typeInvert, &typeSignal, &typeFetch, &typeOsmotret, &typeMir, &typePlus, &typeMinus, &typeMulation, &typeDivision};
+    char lexemes[] = { LEX_KUBIT, LEX_PERO, LEX_CRAFT, LEX_INPUT, LEX_IZLOZHIT, LEX_EXIT, LEX_CHEST, LEX_CELL, LEX_STOP, LEX_ENCHANT, LEX_DISENCHANT, LEX_INVERT, LEX_SIGNAL, LEX_FETCH, LEX_OSMOTRET, LEX_MIR, LEX_PLUS, LEX_MINUS, LEX_MULATION, LEX_DIVISION};
 
     char getKeywordType(const char* word) {
         int size = sizeof(automats) / sizeof(automats[0]);
@@ -351,10 +352,6 @@ namespace Lexer
         if (FST::execute(typeIdentificator)) return LEX_ID;
         return 0;
     }
-    bool isBinaryLiteral(const char* word) {
-        typeBinaryLiteral.string = word;
-        return (FST::execute(typeBinaryLiteral));
-    }
     void putLex(LT::LexTable& lt, char lex, int sn, int idxTI, char op)
     {
         LT::Entry e;
@@ -364,7 +361,7 @@ namespace Lexer
         e.op = op;
         LT::Add(lt, e);
     }
-    int putId(IT::IdTable& it, LT::LexTable& lt, const char* word, const char* scope, IT::IDDATATYPE datatype, IT::IDTYPE idtype, int line,bool isDeclaration)
+    int putId(IT::IdTable& it, LT::LexTable& lt, const char* word, const char* scope, IT::IDDATATYPE datatype, IT::IDTYPE idtype, int line, bool isDeclaration)
     {
         char id[256] = { 0 };
         strcpy_s(id, sizeof(id), word);
@@ -375,7 +372,7 @@ namespace Lexer
             if (sameName && sameScope)
             {
                 if (isDeclaration)
-                    throw ERROR_THROW_IN(608, line, 0);
+                    throw ERROR_THROW_IN(300, line);
                 return i;
             }
         }
@@ -386,6 +383,7 @@ namespace Lexer
         e.idxfirstLE = lt.size;
         e.iddatatype = datatype;
         e.idtype = idtype;
+        e.declPosition = -1;
         strcpy_s(e.scope, sizeof(e.scope), scope);
         memset(&e.value, 0, sizeof(e.value));
         IT::Add(it, e);
@@ -419,13 +417,12 @@ namespace Lexer
         pushScope(scopes, scopeTop, "global");
         char pendingFunction[256] = "";
         char pendingChestName[256] = "";
-        int mainCount = 0;
         bool functionParams = false;
         bool expectChestBody = false;
         bool declaration = false;
         bool insideCell = false;
         int  cellCounter = 0;
-        int  declPosition = 0;
+        int  declPosition = -1;
         int pendingChestLtIdx = -1;
         IT::IDDATATYPE current = IT::KUBIT;
         for (int i = 0; i < in.tokenCount; i++)
@@ -463,10 +460,19 @@ namespace Lexer
                     putLex(lt, lex, line, idxTI);
                     continue;
                 }
-                else if (lex == LEX_ENCHANT) {
+                else if (lex == LEX_ENCHANT || lex == LEX_PLUS) {
                     if (FST::execute(typeEnchant)) putLex(lt, lex, line, LT_TI_NULLIDX, 'P');
                     else if (FST::execute(typeDisenchant)) putLex(lt, lex, line, LT_TI_NULLIDX, 'M');
                     else if (FST::execute(typeInvert)) putLex(lt, lex, line, LT_TI_NULLIDX, 'I');
+                    else if (FST::execute(typePlus)) putLex(lt, lex, line, LT_TI_NULLIDX, '+');
+                    else if (FST::execute(typeMinus)) {
+                        if (strcmp((const char*)in.text[i + 1], ">") == 0) {
+                            putLex(lt, '-', line, LT_TI_NULLIDX); continue;
+                        }
+                        putLex(lt, lex, line, LT_TI_NULLIDX, '-');
+                    }
+                    else if (FST::execute(typeMulation)) putLex(lt, lex, line, LT_TI_NULLIDX, '*');
+                    else if (FST::execute(typeDivision)) putLex(lt, lex, line, LT_TI_NULLIDX, '/');
                     continue;
                 }
                 putLex(lt, lex, line, LT_TI_NULLIDX);
@@ -493,20 +499,6 @@ namespace Lexer
                 putLex(lt, LEX_LITERAL, line, idx);
                 continue;
             }
-            if (isBinaryLiteral(word)) {
-                char number[9];
-                strncpy_s(number, word, 8);
-                number[8] = '\0';
-                int idx = putId(it, lt, word, scopes[scopeTop - 1], IT::KUBIT, IT::L, line, false);
-                it.table[idx].value.vint = strtol(word, NULL, 2);
-                if (initIdx != -1) {
-                    it.table[initIdx].value.vint = it.table[idx].value.vint;
-                    initIdx = -1;
-                }
-                if (it.table[idx].value.vint < -129 || it.table[idx].value.vint > 127) throw ERROR_THROW_IN(615, line, 0);
-                putLex(lt, LEX_BINARY_LITERAL, line, idx);
-                continue;
-            }
             if (isNumber(word)) {
                 int idx = putId(it, lt, word, scopes[scopeTop - 1], IT::KUBIT, IT::L, line, false);
                 it.table[idx].value.vint = strtol(word, NULL, 10);
@@ -514,7 +506,7 @@ namespace Lexer
                     it.table[initIdx].value.vint = it.table[idx].value.vint;
                     initIdx = -1;
                 }
-                if (it.table[idx].value.vint < -129 || it.table[idx].value.vint > 127) throw ERROR_THROW_IN(615, line, 0);
+                if (it.table[idx].value.vint < -128 || it.table[idx].value.vint > 127) throw ERROR_THROW_IN(307, line);
                 putLex(lt, LEX_LITERAL, line, idx);
                 continue;
             }
@@ -551,7 +543,7 @@ namespace Lexer
                         pendingChestLtIdx = -1;
                     }
                     else {
-                        pushScope(scopes, scopeTop, "áëîê");
+                        pushScope(scopes, scopeTop, "Ìèð");
                     }
                 }
                 else if (c == '}') {
@@ -580,7 +572,7 @@ namespace Lexer
                     IT::IDTYPE idType = isFunction ? IT::F : IT::V;
                     int idxTI = putId(it, lt, word, scopes[scopeTop - 1], current, idType, line, true);
                     it.table[idxTI].declPosition = declPosition;
-                    if (strcmp((const char*)in.text[i + 1], "=") == 0) {it.table[idxTI].isInitialized = true; initIdx = idxTI;}
+                    if (strcmp((const char*)in.text[i + 1], "=") == 0) { it.table[idxTI].isInitialized = true; initIdx = idxTI; }
                     if (isFunction) {
                         it.table[idxTI].iddatatype = current;
                         strcpy_s(pendingFunction, sizeof(pendingFunction), word);
@@ -601,7 +593,7 @@ namespace Lexer
                 putLex(lt, LEX_ID, line, idxTI);
                 continue;
             }
-            throw ERROR_THROW_IN(200, line, 0);
+            throw ERROR_THROW_IN(200, line);
         }
     }
     void writeLexTable(LT::LexTable& lt, IT::IdTable& it, std::ostream& out)
@@ -631,7 +623,7 @@ namespace Lexer
     }
     void writeIdTable(IT::IdTable& it, std::ostream& out)
     {
-        out << "\n----- ÒÀÁËÈÖÀ ÈÄÅÍÒÈÔÈÊÀÒÎÐÎÂ -----\n";
+        out << "\n----- Òàáëèöà èäåíòèôèêàòîðîâ -----\n";
 
         out << std::setfill(' ') << "¹" << std::setw(8) << "ID" << std::setw(70) << "Äàííûå" << std::setw(12) << "Îáëàñòü" << '\n';
 
@@ -640,10 +632,7 @@ namespace Lexer
             IT::Entry e = IT::GetEntry(it, i);
             const char* dataStr =
                 (e.iddatatype == IT::KUBIT) ? "êóáèò" : "ïåðî";
-            out << std::left << std::setw(4) << i << std::setw(70) << e.id << std::setw(10) << dataStr << std::setw(12) << e.scope << std::setw(5);
-            if (e.declPosition != -1) {
-                out << e.declPosition;
-            }
+            out << std::left << std::setw(4) << i << std::setw(70) << e.id << std::setw(10) << dataStr << std::setw(12) << e.scope;
             out << '\n';
         }
     }

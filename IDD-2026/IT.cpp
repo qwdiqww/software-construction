@@ -14,6 +14,7 @@ namespace IT {
 
         for (int i = 0; i < size; i++) {
             it.table[i].idxfirstLE = -1;
+            it.table[i].declPosition = -1;
             it.table[i].id[0] = 0;
             it.table[i].iddatatype = KUBIT;
             it.table[i].idtype = V;

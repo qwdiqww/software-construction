@@ -4,7 +4,6 @@ using namespace std;
 
 namespace Out {
     OUT getout(wchar_t outfile[]) {
-
         OUT out;
         out.streamOut = new std::ofstream;
         out.streamOut->open(outfile);
@@ -15,11 +14,10 @@ namespace Out {
         wcscpy_s(out.outfile, outfile);
         return out;
     }
-
     void WriteErrorOut(OUT out, Error::ERROR error) {
         if (error.inext.line != -1)
         {
-            *out.streamOut << "Ошибка: " << error.id << ": " << error.massage << ", строка: " << error.inext.line << ", позиция: " << error.inext.col << endl << endl;
+            *out.streamOut << "Ошибка: " << error.id << ": " << error.massage << ", строка: " << error.inext.line << endl << endl;
         }
         else {
             *out.streamOut << "Ошибка: " << error.id << ":" << error.massage << endl;

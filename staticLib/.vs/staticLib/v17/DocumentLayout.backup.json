@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unik\\3sem\\courseworkKPO\\staticLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC57B52-5EA7-43FA-99EA-D404A2DC14CD}|staticLib\\staticLib.vcxproj|D:\\unik\\3sem\\courseworkKPO\\staticLib\\staticLib\\staticLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DC57B52-5EA7-43FA-99EA-D404A2DC14CD}|staticLib\\staticLib.vcxproj|solutionrelative:staticLib\\staticLib.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 290,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "staticLib.cpp",
+              "DocumentMoniker": "D:\\unik\\3sem\\courseworkKPO\\staticLib\\staticLib\\staticLib.cpp",
+              "RelativeDocumentMoniker": "staticLib\\staticLib.cpp",
+              "ToolTip": "D:\\unik\\3sem\\courseworkKPO\\staticLib\\staticLib\\staticLib.cpp",
+              "RelativeToolTip": "staticLib\\staticLib.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-29T13:17:40.113Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

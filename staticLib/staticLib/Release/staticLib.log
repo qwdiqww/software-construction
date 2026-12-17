@@ -1,0 +1,40 @@
+﻿Сборка начата 11.12.2026 17:48:30.
+Уровень детализации журнала: Normal.     1>Проект "D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.vcxproj" в узле 2 (целевые объекты Rebuild).
+     1>_PrepareForClean:
+         Файл "Release\staticLib.tlog\staticLib.lastbuildstate" удаляется.
+       PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Release\staticLib.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Release\staticLib.tlog\unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _LIB /D _UNICODE /D UNICODE /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Yc"pch.h" /Fp"Release\staticLib.pch" /Fo"Release\\" /Fd"D:\unik\3sem\courseworkKPO\staticLib\Release\staticLib.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt pch.cpp
+         pch.cpp
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:column /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _LIB /D _UNICODE /D UNICODE /Gm- /EHsc /MD /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /permissive- /Yu"pch.h" /Fp"Release\staticLib.pch" /Fo"Release\\" /Fd"D:\unik\3sem\courseworkKPO\staticLib\Release\staticLib.pdb" /external:W3 /Gd /TP /analyze- /FC /errorReport:prompt staticLib.cpp
+         staticLib.cpp
+     1>D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.cpp(1,9): warning C4603: _CRT_SECURE_NO_WARNINGS: макрос не определен или определение изменилось после использования предкомпилированного заголовка
+         (компиляция исходного файла "/staticLib.cpp")
+             D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.cpp(1,9):
+             Добавление макроопределения в предкомпилированный заголовок вместо определения его здесь
+             D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.cpp(2,1):
+             использование предварительно скомпилированного заголовка
+         
+       Lib:
+         C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\Lib.exe /OUT:"D:\unik\3sem\courseworkKPO\staticLib\Release\staticLib.lib" /NOLOGO /MACHINE:X86 /LTCG Release\pch.obj
+         Release\staticLib.obj
+         staticLib.vcxproj -> D:\unik\3sem\courseworkKPO\staticLib\Release\staticLib.lib
+       FinalizeBuildStatus:
+         Файл "Release\staticLib.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Release\staticLib.tlog\staticLib.lastbuildstate".
+     1>Сборка проекта "D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.vcxproj" завершена (целевые объекты Rebuild).
+
+Сборка успешно завершена.
+
+       "D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.vcxproj" (целевой объект Rebuild ) (1) ->
+       (Целевой объект ClCompile) -> 
+         D:\unik\3sem\courseworkKPO\staticLib\staticLib\staticLib.cpp(1,9): warning C4603: _CRT_SECURE_NO_WARNINGS: макрос не определен или определение изменилось после использования предкомпилированного заголовка
+
+    Предупреждений: 1
+    Ошибок: 0
+
+Прошло времени 00:00:02.19

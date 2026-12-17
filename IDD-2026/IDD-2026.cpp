@@ -10,61 +10,69 @@
 #include "Lexer.h"
 #include "MFST.h"
 #include "Semantic.h"
+#include "PolishNotation.h"
+#include "Generation.h"
 
-int _tmain(int argc, _TCHAR* argv[]) {
+int _tmain(int argc, _TCHAR* argv[])
+{
     setlocale(LC_ALL, "rus");
     Log::LOG log = Log::INITLOG;
-    Out::OUT out = Out::INITOUT;
+    Out::OUT outFile = Out::INITOUT;
     In::IN in{};
-    bool isValid = false;
     LT::LexTable lt = LT::Create(LT_MAXSIZE);
     IT::IdTable it = IT::Create(TI_MAXSIZE);
-    try {
+    bool isValid = false;
+    try
+    {
         Parm::PARM parm = Parm::getparm(argc, argv);
-        std::wcout << L"-in:" << parm.in
-            << L"  -out:" << parm.out
-            << L"  -log:" << parm.log << std::endl;
         log = Log::getlog(parm.log);
+        outFile = Out::getout(parm.out);
         Log::WriteLog(log);
         Log::WriteParm(log, parm);
+        std::ostream& traceOut = parm.traceToConsole ? std::cout : *log.stream;
         in = In::getin(parm.in);
         isValid = true;
         Log::WriteIn(log, in);
-        std::cout << "Символов: " << in.size
-            << ", строк: " << in.lines + 1
-            << ", проигнорировано: " << in.ignor << std::endl;
         Lexer::Lexer(in, lt, it);
-        std::cout << "\nЛексем: " << lt.size
-            << ", идентификаторов: " << it.size << std::endl;
-        Lexer::writeLexTable(lt, it, *log.stream);
-        Lexer::writeIdTable(it, *log.stream);
+        std::cout << "Символов: " << in.size << ", строк: " << in.lines + 1 << ", проигнорировано: " << in.ignor << std::endl;
+        std::cout << "\nЛексем: " << lt.size << ", идентификаторов: " << it.size << std::endl;
         Lexer::writeLexTable(lt, it, std::cout);
         Lexer::writeIdTable(it, std::cout);
-        out = Out::getout(parm.out);
-        Out::WriteInOut(out, in);
+        Lexer::writeLexTable(lt, it, *log.stream);
+        Lexer::writeIdTable(it, *log.stream);
         MFST::Mfst mfst(lt, GRB::getGreibach());
-        if (mfst.start(std::cout)) {
+        if (mfst.start(traceOut))
+        {
             std::cout << "\n----- Дерево разбора -----\n";
             mfst.printrules(std::cout);
-            if (Semantic::Analyze(it, lt)) {
-                std::cout << "Семантический анализатор не обнаружил ошибок" << std::endl;
+            mfst.savededucation();
+            if (Semantic::Analyze(it, lt))
+            {
+                std::cout << "Семантический анализатор ошибок не обнаружил\n";
+                *log.stream << "Семантический анализатор ошибок не обнаружил\n";
+                Polish::PolishNotationAll(lt, it);
+                std::ostream& polizOut = parm.polizToConsole ? std::cout : *log.stream;
+                Lexer::writeLexTable(lt, it, polizOut);
+                CG::Generate(mfst.deducation, lt,it,*outFile.streamOut);
+                std::cout << "Ассемблерный код успешно сгенерирован!\n";
             }
         }
-        else {
-            std::cout << "\nОшибка построения дерева разбора\n";
+        else
+        {
+            std::cout << "\nНе удалось построить дерево разбора\n";
         }
     }
-    catch (Error::ERROR e) {
+    catch (Error::ERROR e)
+    {
         std::cout << "Ошибка " << e.id << ": " << e.massage;
-        if (e.inext.line != -1) {
-            std::cout << ", строка: " << e.inext.line
-                << ", позиция: " << e.inext.col;
-        }
+        if (e.inext.line != -1)
+            std::cout << ", строка: " << e.inext.line;
         std::cout << std::endl;
         Log::WriteError(log, e);
     }
-    if (isValid) In::freein(in);
-    Out::Close(out);
+    if (isValid)
+        In::freein(in);
+    Out::Close(outFile);
     Log::Close(log);
     LT::Delete(lt);
     IT::Delete(it);

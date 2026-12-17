@@ -54,7 +54,7 @@ namespace Log {
 	void WriteError(LOG log, Error::ERROR error) {
 		if (log.stream) {
 			if (error.inext.line != -1) {
-				*log.stream << "Ошибка: " << error.id << ": " << error.massage << " , строка: " << error.inext.line << ", позиция:" << error.inext.col << std::endl;
+				*log.stream << "Ошибка: " << error.id << ": " << error.massage << " , строка: " << error.inext.line << std::endl;
 			}
 			else
 			{
